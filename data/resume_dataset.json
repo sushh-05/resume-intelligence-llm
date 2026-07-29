@@ -1,0 +1,2002 @@
+[
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "Avery Johnson\nEmail: avery.johnson@example.com\nPhone: +1 555-0107\nLocation: Bengaluru\nCurrent Role: Data Scientist\nExperience: 2 years\nSkills: \nPython, Pandas, SQL, Scikit-learn\nEducation: B.Tech Computer Science, National Institute of Technology, 2012\nCertification: AWS Certified Cloud Practitioner\nWork: TechNova 100 | Data Scientist | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Avery Johnson",
+                       "email":  "avery.johnson@example.com",
+                       "phone":  "+1 555-0107",
+                       "location":  "Bengaluru",
+                       "total_experience_years":  2,
+                       "skills":  [
+                                      "Python",
+                                      "Pandas",
+                                      "SQL",
+                                      "Scikit-learn"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2012"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 100",
+                                                   "role":  "Data Scientist",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "AWS Certified Cloud Practitioner"
+                                          ],
+                       "summary":  "Avery Johnson is a Data Scientist with 2 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Mia Chen\nEmail: mia.chen@example.com\nLocation: Hyderabad\nCurrent Role: Backend Engineer\nExperience: 3 years\nSkills: \nPython, FastAPI, PostgreSQL, Docker\nEducation: B.E. Information Technology, National Institute of Technology, 2013\nCertification: Oracle Java Foundations\nWork: TechNova 101 | Backend Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Mia Chen",
+                       "email":  "mia.chen@example.com",
+                       "phone":  "",
+                       "location":  "Hyderabad",
+                       "total_experience_years":  3,
+                       "skills":  [
+                                      "Python",
+                                      "FastAPI",
+                                      "PostgreSQL",
+                                      "Docker"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Information Technology",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2013"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 101",
+                                                   "role":  "Backend Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Oracle Java Foundations"
+                                          ],
+                       "summary":  "Mia Chen is a Backend Engineer with 3 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "L1@m P@tel\nEm@1l: l1@m.p@tel@ex@mple.c0m\nPh0ne: +1 555-0129\nL0c@t10n: Pune\nCurrent R0le: ML Eng1neer\nExper1ence: 4 ye@rs\nSk1lls: \nPyT0rch, Tr@nsf0rmers, ML0ps, Kubernetes\nEduc@t10n: M.Tech @rt1f1c1@l 1ntell1gence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2014\nCert1f1c@t10n: Tens0rFl0w Devel0per\nW0rk: TechN0v@ 102 | ML Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Liam Patel",
+                       "email":  "liam.patel@example.com",
+                       "phone":  "+1 555-0129",
+                       "location":  "Pune",
+                       "total_experience_years":  4,
+                       "skills":  [
+                                      "PyTorch",
+                                      "Transformers",
+                                      "MLOps",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Artificial Intelligence",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2014"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 102",
+                                                   "role":  "ML Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "TensorFlow Developer"
+                                          ],
+                       "summary":  "Liam Patel is a ML Engineer with 4 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Noah Williams\nEmail: noah.williams@example.com\nPhone: +1 555-0130\nLocation: Chennai\nCurrent Role: DevOps Engineer\nExperience: 5 years\nSkills: \nAWS, Terraform, Docker, Kubernetes\nEducation: B.Tech Electronics, National Institute of Technology, 2015\nWork: TechNova 103 | DevOps Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Noah Williams",
+                       "email":  "noah.williams@example.com",
+                       "phone":  "+1 555-0130",
+                       "location":  "Chennai",
+                       "total_experience_years":  5,
+                       "skills":  [
+                                      "AWS",
+                                      "Terraform",
+                                      "Docker",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Electronics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2015"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 103",
+                                                   "role":  "DevOps Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Noah Williams is a DevOps Engineer with 5 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "Emma Garcia\nLocation: Delhi\nEmail: emma.garcia@example.com\nExperience: 6 years\nSkills: \nPhone: +1 555-0141\nPython, spaCy, Transformers, LLM Evaluation\nCertification: DeepLearning.AI NLP Specialization\nEducation: M.S. Data Science, National Institute of Technology, 2016\nCurrent Role: NLP Engineer",
+        "output":  {
+                       "candidate_name":  "Emma Garcia",
+                       "email":  "emma.garcia@example.com",
+                       "phone":  "+1 555-0141",
+                       "location":  "Delhi",
+                       "total_experience_years":  6,
+                       "skills":  [
+                                      "Python",
+                                      "spaCy",
+                                      "Transformers",
+                                      "LLM Evaluation"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.S. Data Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2016"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 104",
+                                                   "role":  "NLP Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "DeepLearning.AI NLP Specialization"
+                                          ],
+                       "summary":  "Emma Garcia is a NLP Engineer with 6 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "Olivia Brown\nEmail: olivia.brown@example.com\nPhone: +1 555-0152\nLocation: Mumbai\nCurrent Role: Data Analyst\nExperience: 7 years\nSkills: \nSQL, Power BI, Excel, Python\nEducation: B.Sc Statistics, National Institute of Technology, 2017\nCertification: Google Data Analytics\nWork: TechNova 105 | Data Analyst | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Olivia Brown",
+                       "email":  "olivia.brown@example.com",
+                       "phone":  "+1 555-0152",
+                       "location":  "Mumbai",
+                       "total_experience_years":  7,
+                       "skills":  [
+                                      "SQL",
+                                      "Power BI",
+                                      "Excel",
+                                      "Python"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Sc Statistics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2017"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 105",
+                                                   "role":  "Data Analyst",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Google Data Analytics"
+                                          ],
+                       "summary":  "Olivia Brown is a Data Analyst with 7 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Ethan Davis\nEmail: ethan.davis@example.com\nLocation: Kolkata\nCurrent Role: Software Engineer\nExperience: 8 years\nSkills: \nJava, Spring Boot, REST APIs, MySQL\nEducation: B.Tech Computer Engineering, National Institute of Technology, 2018\nCertification: Azure Fundamentals\nWork: TechNova 106 | Software Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Ethan Davis",
+                       "email":  "ethan.davis@example.com",
+                       "phone":  "",
+                       "location":  "Kolkata",
+                       "total_experience_years":  8,
+                       "skills":  [
+                                      "Java",
+                                      "Spring Boot",
+                                      "REST APIs",
+                                      "MySQL"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Engineering",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2018"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 106",
+                                                   "role":  "Software Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Fundamentals"
+                                          ],
+                       "summary":  "Ethan Davis is a Software Engineer with 8 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "S0ph1@ W1ls0n\nEm@1l: s0ph1@.w1ls0n@ex@mple.c0m\nPh0ne: +1 555-0174\nL0c@t10n: @hmed@b@d\nCurrent R0le: Cl0ud Eng1neer\nExper1ence: 9 ye@rs\nSk1lls: \n@zure, Pyth0n, C1/CD, L1nux\nEduc@t10n: B.E. C0mputer Sc1ence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2019\nCert1f1c@t10n: @zure @dm1n1str@t0r @ss0c1@te\nW0rk: TechN0v@ 107 | Cl0ud Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Sophia Wilson",
+                       "email":  "sophia.wilson@example.com",
+                       "phone":  "+1 555-0174",
+                       "location":  "Ahmedabad",
+                       "total_experience_years":  9,
+                       "skills":  [
+                                      "Azure",
+                                      "Python",
+                                      "CI/CD",
+                                      "Linux"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2019"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 107",
+                                                   "role":  "Cloud Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Administrator Associate"
+                                          ],
+                       "summary":  "Sophia Wilson is a Cloud Engineer with 9 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Lucas Martin\nEmail: lucas.martin@example.com\nPhone: +1 555-0185\nLocation: Jaipur\nCurrent Role: QA Automation Engineer\nExperience: 2 years\nSkills: \nSelenium, Pytest, API Testing, GitHub Actions\nEducation: B.Tech IT, National Institute of Technology, 2020\nWork: TechNova 108 | QA Automation Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Lucas Martin",
+                       "email":  "lucas.martin@example.com",
+                       "phone":  "+1 555-0185",
+                       "location":  "Jaipur",
+                       "total_experience_years":  2,
+                       "skills":  [
+                                      "Selenium",
+                                      "Pytest",
+                                      "API Testing",
+                                      "GitHub Actions"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech IT",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2020"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 108",
+                                                   "role":  "QA Automation Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Lucas Martin is a QA Automation Engineer with 2 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "Isabella Moore\nLocation: Gurugram\nEmail: isabella.moore@example.com\nExperience: 3 years\nSkills: \nPhone: +1 555-0196\nAirflow, Python, dbt, Snowflake\nCertification: SnowPro Core\nEducation: M.Tech Software Systems, National Institute of Technology, 2021\nCurrent Role: Product Data Engineer",
+        "output":  {
+                       "candidate_name":  "Isabella Moore",
+                       "email":  "isabella.moore@example.com",
+                       "phone":  "+1 555-0196",
+                       "location":  "Gurugram",
+                       "total_experience_years":  3,
+                       "skills":  [
+                                      "Airflow",
+                                      "Python",
+                                      "dbt",
+                                      "Snowflake"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Software Systems",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2021"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 109",
+                                                   "role":  "Product Data Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "SnowPro Core"
+                                          ],
+                       "summary":  "Isabella Moore is a Product Data Engineer with 3 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "Mason Taylor\nEmail: mason.taylor@example.com\nPhone: +1 555-0107\nLocation: Bengaluru\nCurrent Role: Data Scientist\nExperience: 4 years\nSkills: \nPython, Pandas, SQL, Scikit-learn\nEducation: B.Tech Computer Science, National Institute of Technology, 2012\nCertification: AWS Certified Cloud Practitioner\nWork: TechNova 110 | Data Scientist | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Mason Taylor",
+                       "email":  "mason.taylor@example.com",
+                       "phone":  "+1 555-0107",
+                       "location":  "Bengaluru",
+                       "total_experience_years":  4,
+                       "skills":  [
+                                      "Python",
+                                      "Pandas",
+                                      "SQL",
+                                      "Scikit-learn"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2012"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 110",
+                                                   "role":  "Data Scientist",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "AWS Certified Cloud Practitioner"
+                                          ],
+                       "summary":  "Mason Taylor is a Data Scientist with 4 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Amelia Anderson\nEmail: amelia.anderson@example.com\nLocation: Hyderabad\nCurrent Role: Backend Engineer\nExperience: 5 years\nSkills: \nPython, FastAPI, PostgreSQL, Docker\nEducation: B.E. Information Technology, National Institute of Technology, 2013\nCertification: Oracle Java Foundations\nWork: TechNova 111 | Backend Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Amelia Anderson",
+                       "email":  "amelia.anderson@example.com",
+                       "phone":  "",
+                       "location":  "Hyderabad",
+                       "total_experience_years":  5,
+                       "skills":  [
+                                      "Python",
+                                      "FastAPI",
+                                      "PostgreSQL",
+                                      "Docker"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Information Technology",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2013"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 111",
+                                                   "role":  "Backend Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Oracle Java Foundations"
+                                          ],
+                       "summary":  "Amelia Anderson is a Backend Engineer with 5 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "L0g@n Th0m@s\nEm@1l: l0g@n.th0m@s@ex@mple.c0m\nPh0ne: +1 555-0129\nL0c@t10n: Pune\nCurrent R0le: ML Eng1neer\nExper1ence: 6 ye@rs\nSk1lls: \nPyT0rch, Tr@nsf0rmers, ML0ps, Kubernetes\nEduc@t10n: M.Tech @rt1f1c1@l 1ntell1gence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2014\nCert1f1c@t10n: Tens0rFl0w Devel0per\nW0rk: TechN0v@ 112 | ML Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Logan Thomas",
+                       "email":  "logan.thomas@example.com",
+                       "phone":  "+1 555-0129",
+                       "location":  "Pune",
+                       "total_experience_years":  6,
+                       "skills":  [
+                                      "PyTorch",
+                                      "Transformers",
+                                      "MLOps",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Artificial Intelligence",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2014"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 112",
+                                                   "role":  "ML Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "TensorFlow Developer"
+                                          ],
+                       "summary":  "Logan Thomas is a ML Engineer with 6 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Harper Jackson\nEmail: harper.jackson@example.com\nPhone: +1 555-0130\nLocation: Chennai\nCurrent Role: DevOps Engineer\nExperience: 7 years\nSkills: \nAWS, Terraform, Docker, Kubernetes\nEducation: B.Tech Electronics, National Institute of Technology, 2015\nWork: TechNova 113 | DevOps Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Harper Jackson",
+                       "email":  "harper.jackson@example.com",
+                       "phone":  "+1 555-0130",
+                       "location":  "Chennai",
+                       "total_experience_years":  7,
+                       "skills":  [
+                                      "AWS",
+                                      "Terraform",
+                                      "Docker",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Electronics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2015"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 113",
+                                                   "role":  "DevOps Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Harper Jackson is a DevOps Engineer with 7 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "James White\nLocation: Delhi\nEmail: james.white@example.com\nExperience: 8 years\nSkills: \nPhone: +1 555-0141\nPython, spaCy, Transformers, LLM Evaluation\nCertification: DeepLearning.AI NLP Specialization\nEducation: M.S. Data Science, National Institute of Technology, 2016\nCurrent Role: NLP Engineer",
+        "output":  {
+                       "candidate_name":  "James White",
+                       "email":  "james.white@example.com",
+                       "phone":  "+1 555-0141",
+                       "location":  "Delhi",
+                       "total_experience_years":  8,
+                       "skills":  [
+                                      "Python",
+                                      "spaCy",
+                                      "Transformers",
+                                      "LLM Evaluation"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.S. Data Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2016"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 114",
+                                                   "role":  "NLP Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "DeepLearning.AI NLP Specialization"
+                                          ],
+                       "summary":  "James White is a NLP Engineer with 8 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "Evelyn Harris\nEmail: evelyn.harris@example.com\nPhone: +1 555-0152\nLocation: Mumbai\nCurrent Role: Data Analyst\nExperience: 9 years\nSkills: \nSQL, Power BI, Excel, Python\nEducation: B.Sc Statistics, National Institute of Technology, 2017\nCertification: Google Data Analytics\nWork: TechNova 115 | Data Analyst | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Evelyn Harris",
+                       "email":  "evelyn.harris@example.com",
+                       "phone":  "+1 555-0152",
+                       "location":  "Mumbai",
+                       "total_experience_years":  9,
+                       "skills":  [
+                                      "SQL",
+                                      "Power BI",
+                                      "Excel",
+                                      "Python"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Sc Statistics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2017"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 115",
+                                                   "role":  "Data Analyst",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Google Data Analytics"
+                                          ],
+                       "summary":  "Evelyn Harris is a Data Analyst with 9 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Benjamin Clark\nEmail: benjamin.clark@example.com\nLocation: Kolkata\nCurrent Role: Software Engineer\nExperience: 2 years\nSkills: \nJava, Spring Boot, REST APIs, MySQL\nEducation: B.Tech Computer Engineering, National Institute of Technology, 2018\nCertification: Azure Fundamentals\nWork: TechNova 116 | Software Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Benjamin Clark",
+                       "email":  "benjamin.clark@example.com",
+                       "phone":  "",
+                       "location":  "Kolkata",
+                       "total_experience_years":  2,
+                       "skills":  [
+                                      "Java",
+                                      "Spring Boot",
+                                      "REST APIs",
+                                      "MySQL"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Engineering",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2018"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 116",
+                                                   "role":  "Software Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Fundamentals"
+                                          ],
+                       "summary":  "Benjamin Clark is a Software Engineer with 2 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "@b1g@1l Lew1s\nEm@1l: @b1g@1l.lew1s@ex@mple.c0m\nPh0ne: +1 555-0174\nL0c@t10n: @hmed@b@d\nCurrent R0le: Cl0ud Eng1neer\nExper1ence: 3 ye@rs\nSk1lls: \n@zure, Pyth0n, C1/CD, L1nux\nEduc@t10n: B.E. C0mputer Sc1ence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2019\nCert1f1c@t10n: @zure @dm1n1str@t0r @ss0c1@te\nW0rk: TechN0v@ 117 | Cl0ud Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Abigail Lewis",
+                       "email":  "abigail.lewis@example.com",
+                       "phone":  "+1 555-0174",
+                       "location":  "Ahmedabad",
+                       "total_experience_years":  3,
+                       "skills":  [
+                                      "Azure",
+                                      "Python",
+                                      "CI/CD",
+                                      "Linux"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2019"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 117",
+                                                   "role":  "Cloud Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Administrator Associate"
+                                          ],
+                       "summary":  "Abigail Lewis is a Cloud Engineer with 3 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Elijah Robinson\nEmail: elijah.robinson@example.com\nPhone: +1 555-0185\nLocation: Jaipur\nCurrent Role: QA Automation Engineer\nExperience: 4 years\nSkills: \nSelenium, Pytest, API Testing, GitHub Actions\nEducation: B.Tech IT, National Institute of Technology, 2020\nWork: TechNova 118 | QA Automation Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Elijah Robinson",
+                       "email":  "elijah.robinson@example.com",
+                       "phone":  "+1 555-0185",
+                       "location":  "Jaipur",
+                       "total_experience_years":  4,
+                       "skills":  [
+                                      "Selenium",
+                                      "Pytest",
+                                      "API Testing",
+                                      "GitHub Actions"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech IT",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2020"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 118",
+                                                   "role":  "QA Automation Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Elijah Robinson is a QA Automation Engineer with 4 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "Emily Walker\nLocation: Gurugram\nEmail: emily.walker@example.com\nExperience: 5 years\nSkills: \nPhone: +1 555-0196\nAirflow, Python, dbt, Snowflake\nCertification: SnowPro Core\nEducation: M.Tech Software Systems, National Institute of Technology, 2021\nCurrent Role: Product Data Engineer",
+        "output":  {
+                       "candidate_name":  "Emily Walker",
+                       "email":  "emily.walker@example.com",
+                       "phone":  "+1 555-0196",
+                       "location":  "Gurugram",
+                       "total_experience_years":  5,
+                       "skills":  [
+                                      "Airflow",
+                                      "Python",
+                                      "dbt",
+                                      "Snowflake"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Software Systems",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2021"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 119",
+                                                   "role":  "Product Data Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "SnowPro Core"
+                                          ],
+                       "summary":  "Emily Walker is a Product Data Engineer with 5 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "Alexander Hall\nEmail: alexander.hall@example.com\nPhone: +1 555-0107\nLocation: Bengaluru\nCurrent Role: Data Scientist\nExperience: 6 years\nSkills: \nPython, Pandas, SQL, Scikit-learn\nEducation: B.Tech Computer Science, National Institute of Technology, 2012\nCertification: AWS Certified Cloud Practitioner\nWork: TechNova 120 | Data Scientist | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Alexander Hall",
+                       "email":  "alexander.hall@example.com",
+                       "phone":  "+1 555-0107",
+                       "location":  "Bengaluru",
+                       "total_experience_years":  6,
+                       "skills":  [
+                                      "Python",
+                                      "Pandas",
+                                      "SQL",
+                                      "Scikit-learn"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2012"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 120",
+                                                   "role":  "Data Scientist",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "AWS Certified Cloud Practitioner"
+                                          ],
+                       "summary":  "Alexander Hall is a Data Scientist with 6 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Sofia Allen\nEmail: sofia.allen@example.com\nLocation: Hyderabad\nCurrent Role: Backend Engineer\nExperience: 7 years\nSkills: \nPython, FastAPI, PostgreSQL, Docker\nEducation: B.E. Information Technology, National Institute of Technology, 2013\nCertification: Oracle Java Foundations\nWork: TechNova 121 | Backend Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Sofia Allen",
+                       "email":  "sofia.allen@example.com",
+                       "phone":  "",
+                       "location":  "Hyderabad",
+                       "total_experience_years":  7,
+                       "skills":  [
+                                      "Python",
+                                      "FastAPI",
+                                      "PostgreSQL",
+                                      "Docker"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Information Technology",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2013"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 121",
+                                                   "role":  "Backend Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Oracle Java Foundations"
+                                          ],
+                       "summary":  "Sofia Allen is a Backend Engineer with 7 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "D@n1el Y0ung\nEm@1l: d@n1el.y0ung@ex@mple.c0m\nPh0ne: +1 555-0129\nL0c@t10n: Pune\nCurrent R0le: ML Eng1neer\nExper1ence: 8 ye@rs\nSk1lls: \nPyT0rch, Tr@nsf0rmers, ML0ps, Kubernetes\nEduc@t10n: M.Tech @rt1f1c1@l 1ntell1gence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2014\nCert1f1c@t10n: Tens0rFl0w Devel0per\nW0rk: TechN0v@ 122 | ML Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Daniel Young",
+                       "email":  "daniel.young@example.com",
+                       "phone":  "+1 555-0129",
+                       "location":  "Pune",
+                       "total_experience_years":  8,
+                       "skills":  [
+                                      "PyTorch",
+                                      "Transformers",
+                                      "MLOps",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Artificial Intelligence",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2014"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 122",
+                                                   "role":  "ML Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "TensorFlow Developer"
+                                          ],
+                       "summary":  "Daniel Young is a ML Engineer with 8 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Avery King\nEmail: avery.king@example.com\nPhone: +1 555-0130\nLocation: Chennai\nCurrent Role: DevOps Engineer\nExperience: 9 years\nSkills: \nAWS, Terraform, Docker, Kubernetes\nEducation: B.Tech Electronics, National Institute of Technology, 2015\nWork: TechNova 123 | DevOps Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Avery King",
+                       "email":  "avery.king@example.com",
+                       "phone":  "+1 555-0130",
+                       "location":  "Chennai",
+                       "total_experience_years":  9,
+                       "skills":  [
+                                      "AWS",
+                                      "Terraform",
+                                      "Docker",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Electronics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2015"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 123",
+                                                   "role":  "DevOps Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Avery King is a DevOps Engineer with 9 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "Matthew Wright\nLocation: Delhi\nEmail: matthew.wright@example.com\nExperience: 2 years\nSkills: \nPhone: +1 555-0141\nPython, spaCy, Transformers, LLM Evaluation\nCertification: DeepLearning.AI NLP Specialization\nEducation: M.S. Data Science, National Institute of Technology, 2016\nCurrent Role: NLP Engineer",
+        "output":  {
+                       "candidate_name":  "Matthew Wright",
+                       "email":  "matthew.wright@example.com",
+                       "phone":  "+1 555-0141",
+                       "location":  "Delhi",
+                       "total_experience_years":  2,
+                       "skills":  [
+                                      "Python",
+                                      "spaCy",
+                                      "Transformers",
+                                      "LLM Evaluation"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.S. Data Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2016"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 124",
+                                                   "role":  "NLP Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "DeepLearning.AI NLP Specialization"
+                                          ],
+                       "summary":  "Matthew Wright is a NLP Engineer with 2 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "Scarlett Scott\nEmail: scarlett.scott@example.com\nPhone: +1 555-0152\nLocation: Mumbai\nCurrent Role: Data Analyst\nExperience: 3 years\nSkills: \nSQL, Power BI, Excel, Python\nEducation: B.Sc Statistics, National Institute of Technology, 2017\nCertification: Google Data Analytics\nWork: TechNova 125 | Data Analyst | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Scarlett Scott",
+                       "email":  "scarlett.scott@example.com",
+                       "phone":  "+1 555-0152",
+                       "location":  "Mumbai",
+                       "total_experience_years":  3,
+                       "skills":  [
+                                      "SQL",
+                                      "Power BI",
+                                      "Excel",
+                                      "Python"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Sc Statistics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2017"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 125",
+                                                   "role":  "Data Analyst",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Google Data Analytics"
+                                          ],
+                       "summary":  "Scarlett Scott is a Data Analyst with 3 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Joseph Green\nEmail: joseph.green@example.com\nLocation: Kolkata\nCurrent Role: Software Engineer\nExperience: 4 years\nSkills: \nJava, Spring Boot, REST APIs, MySQL\nEducation: B.Tech Computer Engineering, National Institute of Technology, 2018\nCertification: Azure Fundamentals\nWork: TechNova 126 | Software Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Joseph Green",
+                       "email":  "joseph.green@example.com",
+                       "phone":  "",
+                       "location":  "Kolkata",
+                       "total_experience_years":  4,
+                       "skills":  [
+                                      "Java",
+                                      "Spring Boot",
+                                      "REST APIs",
+                                      "MySQL"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Engineering",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2018"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 126",
+                                                   "role":  "Software Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Fundamentals"
+                                          ],
+                       "summary":  "Joseph Green is a Software Engineer with 4 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "Gr@ce B@ker\nEm@1l: gr@ce.b@ker@ex@mple.c0m\nPh0ne: +1 555-0174\nL0c@t10n: @hmed@b@d\nCurrent R0le: Cl0ud Eng1neer\nExper1ence: 5 ye@rs\nSk1lls: \n@zure, Pyth0n, C1/CD, L1nux\nEduc@t10n: B.E. C0mputer Sc1ence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2019\nCert1f1c@t10n: @zure @dm1n1str@t0r @ss0c1@te\nW0rk: TechN0v@ 127 | Cl0ud Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Grace Baker",
+                       "email":  "grace.baker@example.com",
+                       "phone":  "+1 555-0174",
+                       "location":  "Ahmedabad",
+                       "total_experience_years":  5,
+                       "skills":  [
+                                      "Azure",
+                                      "Python",
+                                      "CI/CD",
+                                      "Linux"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2019"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 127",
+                                                   "role":  "Cloud Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Administrator Associate"
+                                          ],
+                       "summary":  "Grace Baker is a Cloud Engineer with 5 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Samuel Adams\nEmail: samuel.adams@example.com\nPhone: +1 555-0185\nLocation: Jaipur\nCurrent Role: QA Automation Engineer\nExperience: 6 years\nSkills: \nSelenium, Pytest, API Testing, GitHub Actions\nEducation: B.Tech IT, National Institute of Technology, 2020\nWork: TechNova 128 | QA Automation Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Samuel Adams",
+                       "email":  "samuel.adams@example.com",
+                       "phone":  "+1 555-0185",
+                       "location":  "Jaipur",
+                       "total_experience_years":  6,
+                       "skills":  [
+                                      "Selenium",
+                                      "Pytest",
+                                      "API Testing",
+                                      "GitHub Actions"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech IT",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2020"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 128",
+                                                   "role":  "QA Automation Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Samuel Adams is a QA Automation Engineer with 6 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "Chloe Nelson\nLocation: Gurugram\nEmail: chloe.nelson@example.com\nExperience: 7 years\nSkills: \nPhone: +1 555-0196\nAirflow, Python, dbt, Snowflake\nCertification: SnowPro Core\nEducation: M.Tech Software Systems, National Institute of Technology, 2021\nCurrent Role: Product Data Engineer",
+        "output":  {
+                       "candidate_name":  "Chloe Nelson",
+                       "email":  "chloe.nelson@example.com",
+                       "phone":  "+1 555-0196",
+                       "location":  "Gurugram",
+                       "total_experience_years":  7,
+                       "skills":  [
+                                      "Airflow",
+                                      "Python",
+                                      "dbt",
+                                      "Snowflake"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Software Systems",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2021"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 129",
+                                                   "role":  "Product Data Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "SnowPro Core"
+                                          ],
+                       "summary":  "Chloe Nelson is a Product Data Engineer with 7 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "David Carter\nEmail: david.carter@example.com\nPhone: +1 555-0107\nLocation: Bengaluru\nCurrent Role: Data Scientist\nExperience: 8 years\nSkills: \nPython, Pandas, SQL, Scikit-learn\nEducation: B.Tech Computer Science, National Institute of Technology, 2012\nCertification: AWS Certified Cloud Practitioner\nWork: TechNova 130 | Data Scientist | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "David Carter",
+                       "email":  "david.carter@example.com",
+                       "phone":  "+1 555-0107",
+                       "location":  "Bengaluru",
+                       "total_experience_years":  8,
+                       "skills":  [
+                                      "Python",
+                                      "Pandas",
+                                      "SQL",
+                                      "Scikit-learn"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2012"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 130",
+                                                   "role":  "Data Scientist",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "AWS Certified Cloud Practitioner"
+                                          ],
+                       "summary":  "David Carter is a Data Scientist with 8 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Victoria Mitchell\nEmail: victoria.mitchell@example.com\nLocation: Hyderabad\nCurrent Role: Backend Engineer\nExperience: 9 years\nSkills: \nPython, FastAPI, PostgreSQL, Docker\nEducation: B.E. Information Technology, National Institute of Technology, 2013\nCertification: Oracle Java Foundations\nWork: TechNova 131 | Backend Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Victoria Mitchell",
+                       "email":  "victoria.mitchell@example.com",
+                       "phone":  "",
+                       "location":  "Hyderabad",
+                       "total_experience_years":  9,
+                       "skills":  [
+                                      "Python",
+                                      "FastAPI",
+                                      "PostgreSQL",
+                                      "Docker"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Information Technology",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2013"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 131",
+                                                   "role":  "Backend Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Oracle Java Foundations"
+                                          ],
+                       "summary":  "Victoria Mitchell is a Backend Engineer with 9 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "Henry Perez\nEm@1l: henry.perez@ex@mple.c0m\nPh0ne: +1 555-0129\nL0c@t10n: Pune\nCurrent R0le: ML Eng1neer\nExper1ence: 2 ye@rs\nSk1lls: \nPyT0rch, Tr@nsf0rmers, ML0ps, Kubernetes\nEduc@t10n: M.Tech @rt1f1c1@l 1ntell1gence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2014\nCert1f1c@t10n: Tens0rFl0w Devel0per\nW0rk: TechN0v@ 132 | ML Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Henry Perez",
+                       "email":  "henry.perez@example.com",
+                       "phone":  "+1 555-0129",
+                       "location":  "Pune",
+                       "total_experience_years":  2,
+                       "skills":  [
+                                      "PyTorch",
+                                      "Transformers",
+                                      "MLOps",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Artificial Intelligence",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2014"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 132",
+                                                   "role":  "ML Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "TensorFlow Developer"
+                                          ],
+                       "summary":  "Henry Perez is a ML Engineer with 2 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Lily Roberts\nEmail: lily.roberts@example.com\nPhone: +1 555-0130\nLocation: Chennai\nCurrent Role: DevOps Engineer\nExperience: 3 years\nSkills: \nAWS, Terraform, Docker, Kubernetes\nEducation: B.Tech Electronics, National Institute of Technology, 2015\nWork: TechNova 133 | DevOps Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Lily Roberts",
+                       "email":  "lily.roberts@example.com",
+                       "phone":  "+1 555-0130",
+                       "location":  "Chennai",
+                       "total_experience_years":  3,
+                       "skills":  [
+                                      "AWS",
+                                      "Terraform",
+                                      "Docker",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Electronics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2015"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 133",
+                                                   "role":  "DevOps Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Lily Roberts is a DevOps Engineer with 3 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "Jackson Turner\nLocation: Delhi\nEmail: jackson.turner@example.com\nExperience: 4 years\nSkills: \nPhone: +1 555-0141\nPython, spaCy, Transformers, LLM Evaluation\nCertification: DeepLearning.AI NLP Specialization\nEducation: M.S. Data Science, National Institute of Technology, 2016\nCurrent Role: NLP Engineer",
+        "output":  {
+                       "candidate_name":  "Jackson Turner",
+                       "email":  "jackson.turner@example.com",
+                       "phone":  "+1 555-0141",
+                       "location":  "Delhi",
+                       "total_experience_years":  4,
+                       "skills":  [
+                                      "Python",
+                                      "spaCy",
+                                      "Transformers",
+                                      "LLM Evaluation"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.S. Data Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2016"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 134",
+                                                   "role":  "NLP Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "DeepLearning.AI NLP Specialization"
+                                          ],
+                       "summary":  "Jackson Turner is a NLP Engineer with 4 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "Aria Phillips\nEmail: aria.phillips@example.com\nPhone: +1 555-0152\nLocation: Mumbai\nCurrent Role: Data Analyst\nExperience: 5 years\nSkills: \nSQL, Power BI, Excel, Python\nEducation: B.Sc Statistics, National Institute of Technology, 2017\nCertification: Google Data Analytics\nWork: TechNova 135 | Data Analyst | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Aria Phillips",
+                       "email":  "aria.phillips@example.com",
+                       "phone":  "+1 555-0152",
+                       "location":  "Mumbai",
+                       "total_experience_years":  5,
+                       "skills":  [
+                                      "SQL",
+                                      "Power BI",
+                                      "Excel",
+                                      "Python"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Sc Statistics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2017"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 135",
+                                                   "role":  "Data Analyst",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Google Data Analytics"
+                                          ],
+                       "summary":  "Aria Phillips is a Data Analyst with 5 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Sebastian Campbell\nEmail: sebastian.campbell@example.com\nLocation: Kolkata\nCurrent Role: Software Engineer\nExperience: 6 years\nSkills: \nJava, Spring Boot, REST APIs, MySQL\nEducation: B.Tech Computer Engineering, National Institute of Technology, 2018\nCertification: Azure Fundamentals\nWork: TechNova 136 | Software Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Sebastian Campbell",
+                       "email":  "sebastian.campbell@example.com",
+                       "phone":  "",
+                       "location":  "Kolkata",
+                       "total_experience_years":  6,
+                       "skills":  [
+                                      "Java",
+                                      "Spring Boot",
+                                      "REST APIs",
+                                      "MySQL"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Engineering",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2018"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 136",
+                                                   "role":  "Software Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Fundamentals"
+                                          ],
+                       "summary":  "Sebastian Campbell is a Software Engineer with 6 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "Ell@ P@rker\nEm@1l: ell@.p@rker@ex@mple.c0m\nPh0ne: +1 555-0174\nL0c@t10n: @hmed@b@d\nCurrent R0le: Cl0ud Eng1neer\nExper1ence: 7 ye@rs\nSk1lls: \n@zure, Pyth0n, C1/CD, L1nux\nEduc@t10n: B.E. C0mputer Sc1ence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2019\nCert1f1c@t10n: @zure @dm1n1str@t0r @ss0c1@te\nW0rk: TechN0v@ 137 | Cl0ud Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Ella Parker",
+                       "email":  "ella.parker@example.com",
+                       "phone":  "+1 555-0174",
+                       "location":  "Ahmedabad",
+                       "total_experience_years":  7,
+                       "skills":  [
+                                      "Azure",
+                                      "Python",
+                                      "CI/CD",
+                                      "Linux"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2019"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 137",
+                                                   "role":  "Cloud Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Administrator Associate"
+                                          ],
+                       "summary":  "Ella Parker is a Cloud Engineer with 7 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Jack Evans\nEmail: jack.evans@example.com\nPhone: +1 555-0185\nLocation: Jaipur\nCurrent Role: QA Automation Engineer\nExperience: 8 years\nSkills: \nSelenium, Pytest, API Testing, GitHub Actions\nEducation: B.Tech IT, National Institute of Technology, 2020\nWork: TechNova 138 | QA Automation Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Jack Evans",
+                       "email":  "jack.evans@example.com",
+                       "phone":  "+1 555-0185",
+                       "location":  "Jaipur",
+                       "total_experience_years":  8,
+                       "skills":  [
+                                      "Selenium",
+                                      "Pytest",
+                                      "API Testing",
+                                      "GitHub Actions"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech IT",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2020"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 138",
+                                                   "role":  "QA Automation Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Jack Evans is a QA Automation Engineer with 8 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "Nora Edwards\nLocation: Gurugram\nEmail: nora.edwards@example.com\nExperience: 9 years\nSkills: \nPhone: +1 555-0196\nAirflow, Python, dbt, Snowflake\nCertification: SnowPro Core\nEducation: M.Tech Software Systems, National Institute of Technology, 2021\nCurrent Role: Product Data Engineer",
+        "output":  {
+                       "candidate_name":  "Nora Edwards",
+                       "email":  "nora.edwards@example.com",
+                       "phone":  "+1 555-0196",
+                       "location":  "Gurugram",
+                       "total_experience_years":  9,
+                       "skills":  [
+                                      "Airflow",
+                                      "Python",
+                                      "dbt",
+                                      "Snowflake"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Software Systems",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2021"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 139",
+                                                   "role":  "Product Data Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "SnowPro Core"
+                                          ],
+                       "summary":  "Nora Edwards is a Product Data Engineer with 9 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "Owen Collins\nEmail: owen.collins@example.com\nPhone: +1 555-0107\nLocation: Bengaluru\nCurrent Role: Data Scientist\nExperience: 2 years\nSkills: \nPython, Pandas, SQL, Scikit-learn\nEducation: B.Tech Computer Science, National Institute of Technology, 2012\nCertification: AWS Certified Cloud Practitioner\nWork: TechNova 140 | Data Scientist | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Owen Collins",
+                       "email":  "owen.collins@example.com",
+                       "phone":  "+1 555-0107",
+                       "location":  "Bengaluru",
+                       "total_experience_years":  2,
+                       "skills":  [
+                                      "Python",
+                                      "Pandas",
+                                      "SQL",
+                                      "Scikit-learn"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2012"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 140",
+                                                   "role":  "Data Scientist",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "AWS Certified Cloud Practitioner"
+                                          ],
+                       "summary":  "Owen Collins is a Data Scientist with 2 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Hannah Stewart\nEmail: hannah.stewart@example.com\nLocation: Hyderabad\nCurrent Role: Backend Engineer\nExperience: 3 years\nSkills: \nPython, FastAPI, PostgreSQL, Docker\nEducation: B.E. Information Technology, National Institute of Technology, 2013\nCertification: Oracle Java Foundations\nWork: TechNova 141 | Backend Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Hannah Stewart",
+                       "email":  "hannah.stewart@example.com",
+                       "phone":  "",
+                       "location":  "Hyderabad",
+                       "total_experience_years":  3,
+                       "skills":  [
+                                      "Python",
+                                      "FastAPI",
+                                      "PostgreSQL",
+                                      "Docker"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Information Technology",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2013"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 141",
+                                                   "role":  "Backend Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Oracle Java Foundations"
+                                          ],
+                       "summary":  "Hannah Stewart is a Backend Engineer with 3 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "Wy@tt S@nchez\nEm@1l: wy@tt.s@nchez@ex@mple.c0m\nPh0ne: +1 555-0129\nL0c@t10n: Pune\nCurrent R0le: ML Eng1neer\nExper1ence: 4 ye@rs\nSk1lls: \nPyT0rch, Tr@nsf0rmers, ML0ps, Kubernetes\nEduc@t10n: M.Tech @rt1f1c1@l 1ntell1gence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2014\nCert1f1c@t10n: Tens0rFl0w Devel0per\nW0rk: TechN0v@ 142 | ML Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Wyatt Sanchez",
+                       "email":  "wyatt.sanchez@example.com",
+                       "phone":  "+1 555-0129",
+                       "location":  "Pune",
+                       "total_experience_years":  4,
+                       "skills":  [
+                                      "PyTorch",
+                                      "Transformers",
+                                      "MLOps",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Artificial Intelligence",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2014"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 142",
+                                                   "role":  "ML Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "TensorFlow Developer"
+                                          ],
+                       "summary":  "Wyatt Sanchez is a ML Engineer with 4 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Zoey Morris\nEmail: zoey.morris@example.com\nPhone: +1 555-0130\nLocation: Chennai\nCurrent Role: DevOps Engineer\nExperience: 5 years\nSkills: \nAWS, Terraform, Docker, Kubernetes\nEducation: B.Tech Electronics, National Institute of Technology, 2015\nWork: TechNova 143 | DevOps Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Zoey Morris",
+                       "email":  "zoey.morris@example.com",
+                       "phone":  "+1 555-0130",
+                       "location":  "Chennai",
+                       "total_experience_years":  5,
+                       "skills":  [
+                                      "AWS",
+                                      "Terraform",
+                                      "Docker",
+                                      "Kubernetes"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Electronics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2015"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 143",
+                                                   "role":  "DevOps Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Zoey Morris is a DevOps Engineer with 5 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "Gabriel Rogers\nLocation: Delhi\nEmail: gabriel.rogers@example.com\nExperience: 6 years\nSkills: \nPhone: +1 555-0141\nPython, spaCy, Transformers, LLM Evaluation\nCertification: DeepLearning.AI NLP Specialization\nEducation: M.S. Data Science, National Institute of Technology, 2016\nCurrent Role: NLP Engineer",
+        "output":  {
+                       "candidate_name":  "Gabriel Rogers",
+                       "email":  "gabriel.rogers@example.com",
+                       "phone":  "+1 555-0141",
+                       "location":  "Delhi",
+                       "total_experience_years":  6,
+                       "skills":  [
+                                      "Python",
+                                      "spaCy",
+                                      "Transformers",
+                                      "LLM Evaluation"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.S. Data Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2016"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 144",
+                                                   "role":  "NLP Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "DeepLearning.AI NLP Specialization"
+                                          ],
+                       "summary":  "Gabriel Rogers is a NLP Engineer with 6 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Extract all resume fields into strict JSON while preserving factual values.",
+        "input":  "Penelope Reed\nEmail: penelope.reed@example.com\nPhone: +1 555-0152\nLocation: Mumbai\nCurrent Role: Data Analyst\nExperience: 7 years\nSkills: \nSQL, Power BI, Excel, Python\nEducation: B.Sc Statistics, National Institute of Technology, 2017\nCertification: Google Data Analytics\nWork: TechNova 145 | Data Analyst | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Penelope Reed",
+                       "email":  "penelope.reed@example.com",
+                       "phone":  "+1 555-0152",
+                       "location":  "Mumbai",
+                       "total_experience_years":  7,
+                       "skills":  [
+                                      "SQL",
+                                      "Power BI",
+                                      "Excel",
+                                      "Python"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Sc Statistics",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2017"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 145",
+                                                   "role":  "Data Analyst",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Google Data Analytics"
+                                          ],
+                       "summary":  "Penelope Reed is a Data Analyst with 7 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Parse this resume text and return only schema-compliant structured output.",
+        "input":  "Julian Cook\nEmail: julian.cook@example.com\nLocation: Kolkata\nCurrent Role: Software Engineer\nExperience: 8 years\nSkills: \nJava, Spring Boot, REST APIs, MySQL\nEducation: B.Tech Computer Engineering, National Institute of Technology, 2018\nCertification: Azure Fundamentals\nWork: TechNova 146 | Software Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Julian Cook",
+                       "email":  "julian.cook@example.com",
+                       "phone":  "",
+                       "location":  "Kolkata",
+                       "total_experience_years":  8,
+                       "skills":  [
+                                      "Java",
+                                      "Spring Boot",
+                                      "REST APIs",
+                                      "MySQL"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech Computer Engineering",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2018"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 146",
+                                                   "role":  "Software Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Fundamentals"
+                                          ],
+                       "summary":  "Julian Cook is a Software Engineer with 8 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Identify candidate profile details from noisy text and produce normalized JSON.",
+        "input":  "L@yl@ M0rg@n\nEm@1l: l@yl@.m0rg@n@ex@mple.c0m\nPh0ne: +1 555-0174\nL0c@t10n: @hmed@b@d\nCurrent R0le: Cl0ud Eng1neer\nExper1ence: 9 ye@rs\nSk1lls: \n@zure, Pyth0n, C1/CD, L1nux\nEduc@t10n: B.E. C0mputer Sc1ence, N@t10n@l 1nst1tute 0f Techn0l0gy, 2019\nCert1f1c@t10n: @zure @dm1n1str@t0r @ss0c1@te\nW0rk: TechN0v@ 147 | Cl0ud Eng1neer | 2021-01 t0 Present",
+        "output":  {
+                       "candidate_name":  "Layla Morgan",
+                       "email":  "layla.morgan@example.com",
+                       "phone":  "+1 555-0174",
+                       "location":  "Ahmedabad",
+                       "total_experience_years":  9,
+                       "skills":  [
+                                      "Azure",
+                                      "Python",
+                                      "CI/CD",
+                                      "Linux"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.E. Computer Science",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2019"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 147",
+                                                   "role":  "Cloud Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "Azure Administrator Associate"
+                                          ],
+                       "summary":  "Layla Morgan is a Cloud Engineer with 9 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Convert unstructured resume lines into validated JSON with nested sections.",
+        "input":  "Levi Bell\nEmail: levi.bell@example.com\nPhone: +1 555-0185\nLocation: Jaipur\nCurrent Role: QA Automation Engineer\nExperience: 2 years\nSkills: \nSelenium, Pytest, API Testing, GitHub Actions\nEducation: B.Tech IT, National Institute of Technology, 2020\nWork: TechNova 148 | QA Automation Engineer | 2021-01 to Present",
+        "output":  {
+                       "candidate_name":  "Levi Bell",
+                       "email":  "levi.bell@example.com",
+                       "phone":  "+1 555-0185",
+                       "location":  "Jaipur",
+                       "total_experience_years":  2,
+                       "skills":  [
+                                      "Selenium",
+                                      "Pytest",
+                                      "API Testing",
+                                      "GitHub Actions"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "B.Tech IT",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2020"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 148",
+                                                   "role":  "QA Automation Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+
+                                          ],
+                       "summary":  "Levi Bell is a QA Automation Engineer with 2 years of experience building scalable systems."
+                   }
+    },
+    {
+        "instruction":  "Perform resume information extraction with high precision and no hallucinations.",
+        "input":  "Stella Murphy\nLocation: Gurugram\nEmail: stella.murphy@example.com\nExperience: 3 years\nSkills: \nPhone: +1 555-0196\nAirflow, Python, dbt, Snowflake\nCertification: SnowPro Core\nEducation: M.Tech Software Systems, National Institute of Technology, 2021\nCurrent Role: Product Data Engineer",
+        "output":  {
+                       "candidate_name":  "Stella Murphy",
+                       "email":  "stella.murphy@example.com",
+                       "phone":  "+1 555-0196",
+                       "location":  "Gurugram",
+                       "total_experience_years":  3,
+                       "skills":  [
+                                      "Airflow",
+                                      "Python",
+                                      "dbt",
+                                      "Snowflake"
+                                  ],
+                       "education":  [
+                                         {
+                                             "degree":  "M.Tech Software Systems",
+                                             "institution":  "National Institute of Technology",
+                                             "year":  "2021"
+                                         }
+                                     ],
+                       "work_experience":  [
+                                               {
+                                                   "company":  "TechNova 149",
+                                                   "role":  "Product Data Engineer",
+                                                   "start_date":  "2021-01",
+                                                   "end_date":  "Present",
+                                                   "highlights":  [
+                                                                      "Built and maintained production-grade APIs",
+                                                                      "Collaborated with cross-functional teams"
+                                                                  ]
+                                               }
+                                           ],
+                       "certifications":  [
+                                              "SnowPro Core"
+                                          ],
+                       "summary":  "Stella Murphy is a Product Data Engineer with 3 years of experience building scalable systems."
+                   }
+    }
+]
