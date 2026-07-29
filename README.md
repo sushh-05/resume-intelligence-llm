@@ -1,4 +1,4 @@
-# Resume Intelligence LLM — Domain-Specific Recruitment Automation Platform
+# Resume Intelligence LLM - Domain-Specific Recruitment Automation Platform
 
 **Primary Model:** `Qwen/Qwen2.5-1.5B-Instruct` / `Qwen2.5-3B-Instruct`
 
