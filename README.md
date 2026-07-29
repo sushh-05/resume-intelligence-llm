@@ -4,9 +4,9 @@
 
 ---
 
-## Executive Summary
+## Introduction
 
-This repository contains an end-to-end domain-specific Large Language Model (LLM) prototype of **Resume Intelligence Platform**. The system replaces commercial pay-per-token APIs (GPT-4 Mini) with a fine-tuned, self-hostable open-source model optimized for structured resume parsing, zero-hallucination factual extraction, and low-latency inference.
+This project contains an end-to-end domain-specific Large Language Model (LLM) prototype of **Resume Intelligence Platform**. The system replaces commercial pay-per-token APIs (GPT-4 Mini) with a fine-tuned, self-hostable open-source model optimized for structured resume parsing, zero-hallucination factual extraction, and low-latency inference.
 
 ---
 
